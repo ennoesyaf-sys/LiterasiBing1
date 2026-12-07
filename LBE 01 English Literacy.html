@@ -1,0 +1,305 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>LBE 01 English Literacy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500..900&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#FBFAF6;--surface:#fff;--surface2:#F1EEE3;--ink:#1B2A4A;--soft:#4B5878;--line:#1B2A4A;--shadow:#1B2A4A;--gold:#F8D568;--goldink:#1B2A4A;--coral:#E8554E;--coralink:#B8322C;--okbg:#DDF3E7;--okink:#0C6A41;--okline:#1F8A5B;--okon:#fff;--badbg:#FCE3E0;--badink:#A32A25;--badline:#D64540;--badon:#fff;--slate:#A8B3C8;--pat:rgba(27,42,74,.1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10172A;--surface:#19233E;--surface2:#222E4D;--ink:#F3EFE4;--soft:#B5BFD6;--line:#7A89B0;--shadow:#05080F;--coralink:#FF9088;--coral:#FF6F66;--okbg:#12392B;--okink:#86E6B3;--okline:#3FBF84;--okon:#07261A;--badbg:#4A2024;--badink:#FFABA5;--badline:#F0716B;--badon:#2B0C0F;--slate:#6F7FA3;--pat:rgba(243,239,228,.08);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10172A;--surface:#19233E;--surface2:#222E4D;--ink:#F3EFE4;--soft:#B5BFD6;--line:#7A89B0;--shadow:#05080F;--coralink:#FF9088;--coral:#FF6F66;--okbg:#12392B;--okink:#86E6B3;--okline:#3FBF84;--okon:#07261A;--badbg:#4A2024;--badink:#FFABA5;--badline:#F0716B;--badon:#2B0C0F;--slate:#6F7FA3;--pat:rgba(243,239,228,.08);color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{font-size:clamp(15px,.5vw + 11px,24px)}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Unbounded,"Arial Black",Inter,sans-serif;margin:0;line-height:1.15;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.app{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:.6rem;padding-block:.5rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap}
+.brand{font:800 1.05rem Unbounded,sans-serif}.brand small{display:block;font:600 .72rem Inter;color:var(--soft);letter-spacing:.06em;text-transform:uppercase}
+.pills{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.pill{border:2.5px solid var(--line);border-radius:999px;padding:.2rem .7rem;font-weight:700;font-size:.85rem;background:var(--surface);font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.55rem 1rem;border:3px solid var(--line);border-radius:.75rem;background:var(--surface);font-weight:700;box-shadow:.25rem .25rem 0 var(--shadow);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:.32rem .32rem 0 var(--shadow)}
+.btn:active{transform:translate(.2rem,.2rem);box-shadow:.05rem .05rem 0 var(--shadow)}
+.btn.gold{background:var(--gold);color:var(--goldink)}.btn.lg{font-size:1.15rem;padding:.8rem 1.4rem}.btn.sm{padding:.3rem .7rem;font-size:.85rem;box-shadow:.15rem .15rem 0 var(--shadow)}
+.btn[disabled]{opacity:.4;cursor:not-allowed;box-shadow:none;transform:none}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.stage{overflow:auto;min-height:0;padding:0 .4rem .5rem 0}
+.bottom{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;padding:.2rem .4rem .4rem 0}
+.prog{text-align:center;font-weight:700;font-size:.85rem}.bar{height:.7rem;border:2.5px solid var(--line);border-radius:99px;background:var(--surface);overflow:hidden;margin-top:.25rem}.bar i{display:block;height:100%;background:var(--coral);width:0}
+.card{background:var(--surface);border:3px solid var(--line);border-radius:1rem;box-shadow:.35rem .35rem 0 var(--shadow);padding:1.1rem 1.25rem}
+.chip{display:inline-block;font:800 .68rem Inter;letter-spacing:.07em;text-transform:uppercase;padding:.2rem .55rem;border:2px solid var(--line);border-radius:99px;background:var(--gold);color:var(--goldink)}
+.chip.alt{background:var(--surface2);color:var(--ink)}
+.set{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:1.25rem;height:100%}
+.pane{min-height:0;overflow:auto;padding:.1rem .5rem .6rem .1rem;display:flex;flex-direction:column;gap:.9rem}
+.seg{display:none;gap:.5rem;margin-bottom:.8rem}.seg .btn{flex:1}.seg .btn.on{background:var(--gold);color:var(--goldink)}
+.text h2{font-size:1.25rem}.text .head{display:flex;flex-direction:column;gap:.5rem}
+.para{display:grid;grid-template-columns:1.7rem 1fr;font-size:1.06rem;line-height:1.7;max-width:70ch;margin:.55rem 0;border-radius:.5rem}.para.np{display:block}
+.pn{font:800 .75rem Unbounded;color:var(--coralink);padding-top:.35rem}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%,60%{background:var(--gold);color:var(--goldink)}100%{background:transparent}}
+.fig{margin:1rem 0 .3rem;padding:.8rem;border:2.5px solid var(--line);border-radius:.8rem;background:var(--surface2)}.fig svg{width:100%;height:auto;display:block}.fig figcaption{font-size:.85rem;color:var(--soft);margin-top:.4rem}
+.fig svg text{fill:var(--ink);font-family:Inter,sans-serif}.b1{fill:var(--slate);stroke:var(--line);stroke-width:2}.b2{fill:var(--coral);stroke:var(--line);stroke-width:2}.gl{stroke:var(--line);stroke-opacity:.25}
+table.dt{border-collapse:collapse;width:100%;font-size:1rem}.dt th,.dt td{border:2px solid var(--line);padding:.45rem .6rem;text-align:center}.dt th{background:var(--gold);color:var(--goldink);font-size:.85rem}.dt td:first-child,.dt th:first-child{text-align:left;font-weight:700}
+.diag{display:flex;align-items:center;gap:.4rem}.dn{flex:1;text-align:center;border:2.5px solid var(--line);border-radius:.7rem;background:var(--surface);padding:.6rem .4rem;font-weight:700;font-size:.85rem}.dn small{display:block;font-weight:500;color:var(--soft)}.da{font:800 1.3rem Unbounded}
+.tx{border:2.5px solid var(--line);border-radius:.8rem;padding:.2rem .9rem .5rem;margin:.7rem 0;background:var(--surface2)}.tx h3{font-size:.85rem;color:var(--coralink);margin:.7rem 0 .1rem}
+.post{border:2.5px solid var(--line);border-radius:.8rem;padding:.6rem .9rem .5rem;margin:.6rem 0;background:var(--surface2)}.post header{display:flex;gap:.6rem;align-items:center;font-size:.9rem}.post header b{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--gold);color:var(--goldink);border:2px solid var(--line)}.post header span{color:var(--soft)}.post p{font-size:1.04rem;line-height:1.65;margin-top:.4rem}
+details.vocab{border:2.5px dashed var(--line);border-radius:.8rem;padding:.5rem .9rem;margin-top:.5rem}details.vocab summary{font-weight:800;cursor:pointer}details.vocab dl{margin:.5rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.2rem .8rem;font-size:.95rem}details.vocab dt{font-weight:700}details.vocab dd{margin:0;color:var(--soft)}
+.tabs{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.tab{width:2.5rem;height:2.5rem;border:3px solid var(--line);border-radius:.6rem;background:var(--surface);font:800 .9rem Unbounded;box-shadow:.15rem .15rem 0 var(--shadow)}
+.tab.cur{background:var(--gold);color:var(--goldink);transform:translate(-1px,-1px);box-shadow:.25rem .25rem 0 var(--shadow)}.tab.ok{background:var(--okbg);color:var(--okink);border-color:var(--okline)}.tab.no{background:var(--badbg);color:var(--badink);border-color:var(--badline)}
+.tabs .sc{margin-left:auto;font-weight:700;font-size:.85rem}
+.qh{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}.stem{font-size:1.2rem;font-weight:700;line-height:1.4}
+.opts{display:grid;gap:.6rem;margin:0;padding:0;list-style:none}
+.opt{display:grid;grid-template-columns:auto 1fr auto;gap:.8rem;align-items:center;width:100%;text-align:left;padding:.7rem .9rem;border:3px solid var(--line);border-radius:.8rem;background:var(--surface);box-shadow:.2rem .2rem 0 var(--shadow);font-size:1.02rem;line-height:1.4}
+.opt .k{display:grid;place-items:center;width:2rem;height:2rem;border:2.5px solid var(--line);border-radius:.5rem;font:800 .85rem Unbounded;background:var(--surface2)}
+.opt:hover:not([aria-disabled=true]){background:var(--surface2);transform:translate(-1px,-1px)}
+.opt[aria-disabled=true]{cursor:default;color:var(--soft)}
+.opt.right{background:var(--okbg);border-color:var(--okline);color:var(--okink)}.opt.right .k{background:var(--okline);border-color:var(--okline);color:var(--okon)}
+.opt.wrong{background:var(--badbg);border-color:var(--badline);color:var(--badink)}.opt.wrong .k{background:var(--badline);border-color:var(--badline);color:var(--badon)}
+.tag{font:800 .66rem Inter;letter-spacing:.08em;text-transform:uppercase}
+.fb{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center}
+.nadia{position:relative;width:5.5rem;aspect-ratio:1;border:3px solid var(--line);border-radius:50%;background:radial-gradient(circle at 50% 38%,#FDEBA5,var(--gold));overflow:hidden;box-shadow:.2rem .2rem 0 var(--shadow);flex:none}
+.nadia .halo{position:absolute;inset:6%;width:88%;height:88%}.nadia .ch{position:absolute;left:50%;bottom:-3%;height:114%;aspect-ratio:200/290;transform:translateX(-50%)}
+.nadia.xl{width:min(26rem,44vh,78vw)}.nadia.md{width:8rem}
+.bubble{position:relative;background:var(--surface);border:3px solid var(--line);border-radius:1rem;padding:.7rem 1rem;font-weight:600;box-shadow:.2rem .2rem 0 var(--shadow)}
+.bubble::before{content:"";position:absolute;left:-.62rem;top:1.3rem;width:1rem;height:1rem;background:inherit;border-left:3px solid var(--line);border-bottom:3px solid var(--line);transform:rotate(45deg)}
+.bubble.ok{background:var(--okbg);color:var(--okink)}.bubble.bad{background:var(--badbg);color:var(--badink)}
+.why p{margin-top:.5rem;line-height:1.6}.why .row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}
+.tip{border:2.5px dashed var(--line);border-radius:.8rem;padding:.6rem .9rem;font-size:.95rem}
+.refbtn{align-self:flex-start}
+.cover{position:relative;overflow:hidden;border:3px solid var(--line);border-radius:1.25rem;background:var(--surface);min-height:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem;align-items:center;padding:clamp(1rem,3vw,3rem)}
+.cpat{position:absolute;inset:0;width:100%;height:100%}.cl,.cr{position:relative}
+.eyebrow{font:700 .8rem Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.cover h1{font-size:clamp(2.4rem,min(8.5vw,13vh),6.5rem);font-weight:900;line-height:1;margin:.6rem 0 .8rem;text-transform:uppercase}.cover h1 span{display:block}.cover h1 .alt{color:var(--coralink);font-size:.62em}
+.tagline{display:inline-block;background:var(--gold);color:var(--goldink);border:3px solid var(--line);padding:.35rem .9rem;font:800 1.05rem Unbounded;box-shadow:.25rem .25rem 0 var(--shadow);transform:rotate(-1deg)}
+.facts{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.4rem;padding:0;list-style:none}.facts li{border:2.5px solid var(--line);border-radius:99px;padding:.2rem .75rem;font-weight:600;background:var(--surface);font-size:.9rem}
+.cr{display:flex;flex-direction:column;align-items:center;gap:1rem}.cr .bubble::before{left:50%;top:auto;bottom:-.62rem;margin-left:-.5rem;transform:rotate(-45deg)}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.25rem;align-items:start}.two>div{display:flex;flex-direction:column;gap:1rem}
+h2.t{font-size:clamp(1.4rem,3vw,2.2rem)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;font-size:1.1rem}.steps li::before{content:counter(s);display:grid;place-items:center;width:2.2rem;height:2.2rem;border:3px solid var(--line);background:var(--coral);color:#fff;font:800 1rem Unbounded;border-radius:.5rem;box-shadow:.15rem .15rem 0 var(--shadow)}
+.formula{background:var(--ink);color:var(--bg);border-radius:.8rem;text-align:center;padding:1rem;font:800 clamp(1.1rem,2.4vw,1.8rem) Unbounded}
+.bigscore{font:900 clamp(3.5rem,10vw,7rem) Unbounded;line-height:1}.bigscore small{font-size:.3em;color:var(--soft)}
+.cb{display:grid;grid-template-columns:7rem 1fr auto;gap:.6rem;align-items:center;font-size:.9rem;font-weight:600;margin:.5rem 0}
+.cb .bar{margin:0}.cb .bar i{background:var(--okline)}
+.chips{display:grid;grid-template-columns:repeat(10,1fr);gap:.4rem}.chips .tab{width:100%;height:2.2rem;font-size:.75rem}
+.rv{display:flex;width:100%;text-align:left;gap:.6rem;align-items:center;border:2.5px solid var(--line);border-radius:.7rem;background:var(--surface);padding:.5rem .7rem;margin:.4rem 0;font-size:.92rem}
+.menu{position:fixed;inset:0;background:rgba(8,12,24,.65);display:grid;place-items:center;padding:1rem;z-index:50}
+.sheet{width:min(58rem,100%);max-height:100%;overflow:auto}.sheet h3{font-size:.85rem;margin:1rem 0 .4rem;color:var(--coralink)}.sheet .chips{grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr))}
+@media (max-width:900px){
+.set{grid-template-columns:1fr;height:auto}.pane{overflow:visible;padding-right:.2rem}
+.set[data-pane="text"] .quiz{display:none}.set[data-pane="quiz"] .text{display:none}.seg{display:flex}
+.cover,.two{grid-template-columns:1fr}.cover .cr{order:-1}.nadia.xl{width:min(15rem,50vw)}.chips{grid-template-columns:repeat(5,1fr)}
+.diag{flex-direction:column}.da{transform:rotate(90deg)}.cb{grid-template-columns:5rem 1fr auto}
+.bottom .btn span{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<svg width="0" height="0" style="position:absolute;color:var(--pat)" aria-hidden="true"><defs><pattern id="khatam" width="72" height="72" patternUnits="userSpaceOnUse"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 18H54V54H18Z"/><path d="M36 10.5L61.5 36L36 61.5L10.5 36Z"/><circle cx="36" cy="36" r="6"/></g></pattern></defs></svg>
+<div class="app">
+<header class="top"><div class="brand">LBE 01<small>English Literacy · UTBK–SNBT</small></div><div class="pills"><span class="pill" id="pScore"></span><span class="pill" id="pAns"></span><button class="btn sm" data-act="menu" aria-haspopup="dialog">Daftar soal</button></div></header>
+<main class="stage" id="stage" tabindex="-1"></main>
+<nav class="bottom" aria-label="Navigasi"><button class="btn" id="bPrev">←<span>Sebelumnya</span></button><div class="prog"><div id="pLbl"></div><div class="bar"><i id="pBar"></i></div></div><button class="btn gold" id="bNext"><span>Berikutnya</span>→</button></nav>
+</div>
+<div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Daftar soal"><div class="card sheet" id="sheet"></div></div>
+<div class="sr" id="live" aria-live="polite"></div>
+<script>
+"use strict";
+const SETS=[
+{n:1,cat:'Science & Evidence',title:'What a microphone can — and cannot — hear',num:true,
+ tip:'Jangan langsung menyimpulkan jumlah populasi dari “suara yang terdengar”. Selalu cari bukti yang lebih langsung dalam teks sains.',
+ vocab:[['recognised','dikenali'],['restriction','pembatasan'],['biodiversity','keanekaragaman hayati'],['comparable','sebanding'],['stretched','diregangkan, dilebih-lebihkan']],
+ paras:["For many towns, the loudness of a public square is usually discussed in terms of complaints. A fictional research team in Brookmere decided to test a different approach: instead of asking only how loud the square was, it asked what kinds of sounds could be recognised at different times of day. The team installed microphones at three locations and invited volunteers to label short recordings as traffic, conversation, birdsong, or other sounds. No attempt was made to identify individual speakers.",
+"The researchers expected that the quieter hours would contain a greater variety of recognisable sounds. To test the idea, they compared two equally long recording periods, one before a delivery restriction and one during it. The restriction moved deliveries away from the morning recording window. In both periods, the team used the same locations, microphone settings, and labelling rules. Figure 1 shows the percentage of clips in which each of three sound categories was recognisable. A clip could receive more than one label, so the percentages need not add up to 100.",
+"Birdsong was more frequently recognisable during the restriction, even though the researchers had no evidence that the number of birds had increased. One explanation is acoustic masking: a loud sound may make a softer sound difficult to distinguish. This distinction matters. If the recording shows more detectable birdsong, it does not automatically follow that more birds have arrived. The microphones measure what can be heard, not the size of the bird population.",
+"The town council initially considered using the recordings as proof that the restriction had improved local biodiversity. The researchers recommended a narrower claim. They also proposed direct bird surveys and repeated recordings on comparable days before drawing stronger conclusions. A useful measurement, they argued, becomes misleading when its meaning is stretched beyond what the method can support. The point of the pilot was not to replace other forms of evidence but to help the town decide what evidence to collect next."]},
+{n:2,cat:'Social Systems & Data',title:'The queue that looks efficient',num:true,
+ tip:'Selalu waspadai angka “rata-rata”. Pastikan kamu melihat distribusi data di tiap kelompok agar tidak terjebak kesimpulan yang salah.',
+ vocab:[['conceal','menyembunyikan'],['trade-off','konsekuensi pertukaran'],['abandon','meninggalkan, membatalkan'],['reserve','menyisihkan'],['straightforward','sederhana, mudah']],
+ paras:["A fictional community repair centre in Northbank accepts damaged household objects, including lamps, radios, and small fans. Its original performance report focused on the average time an object spent waiting before a technician began work. When managers introduced a separate fast queue for straightforward repairs, the reported average fell sharply. At first glance, the programme looked like a success, and the centre prepared to adopt the arrangement permanently.",
+"However, a closer inspection revealed that the overall average concealed two different experiences. The fast queue contained far more objects than the complex queue, meaning that its improvements had a strong effect on the combined figure. Meanwhile, complex repairs were waiting longer because technicians were frequently transferred to the fast queue whenever the number of simple jobs increased. Table 1 records the number of objects and average waiting time for each group during two equal reporting periods. The figures concern the time before work begins, not the time required to complete repairs.",
+"The managers had assumed that reducing the average would benefit all customers, but the result showed that an aggregate measure can conceal an unequal distribution of benefits. This does not mean that averages are inherently useless. An average can reveal changes in the system as a whole, particularly when the definition of the measure and the composition of the groups remain visible. The difficulty arises when a single measure is treated as a complete description of a complex service.",
+"The centre considered abandoning the fast queue entirely. Its technicians proposed an alternative: retain the fast queue but reserve a minimum number of technician hours for complex repairs. They also suggested reporting the waiting times of the two groups separately and monitoring how many customers abandon their requests. The director agreed to test the proposal rather than announce another immediate success. The purpose of the new report would be to reveal trade-offs, not to make the centre appear efficient at any cost."]},
+{n:3,cat:'Paired Texts',title:'Should a place keep its old name?',num:false,
+ tip:'Carilah poin di mana kedua penulis setuju (shared position) dan di mana penulis kedua menambahkan perspektif baru (extension).',
+ vocab:[['inherited','diwariskan'],['register','daftar catatan resmi'],['recognition','pengakuan'],['transition','masa peralihan'],['consultation','konsultasi, musyawarah']],
+ a:["When a district changes the name of a street, the decision may appear to concern only a sign at an intersection. Yet street names also appear in personal letters, school records, and the memories of people who grew up nearby. A familiar name links otherwise unrelated accounts of the same place. If the name disappears from ordinary use, residents may find it harder to connect newer descriptions with older documents.",
+"This does not mean that every inherited name deserves to remain on a sign indefinitely. Some names celebrate people or events that a community no longer wishes to honour. A town can respond to this concern without making the older name inaccessible: a public register, for example, could connect previous and current names and explain the reasons for a change. Such a register treats names as records rather than permanent endorsements. In this way, remembering a name need not mean continuing to celebrate what it once represented."],
+ b:["A street sign is more than a tool for navigation. Because it is maintained by public authorities and displayed in shared space, it can signal which people and stories receive official recognition. Residents who question an inherited name are therefore not necessarily trying to erase history. They may be asking whether a particular form of recognition is still appropriate.",
+"Changing a name, however, has practical consequences. Addresses must be updated, businesses may need new stationery, and visitors must learn the new terminology. A responsible change should include a transition period, clear communication, and consultation with people who live or work on the street. These steps cannot settle every disagreement, but they can prevent avoidable disruption. A town should not confuse the inconvenience of a change with a reason to reject it altogether; nor should it ignore the inconvenience simply because the change has a meaningful purpose."]},
+{n:4,cat:'Online Discussion',title:'When a transcript is not enough',num:false,
+ tip:'Perhatikan interaksi antarpeserta. Seringkali saran peserta terakhir adalah sintesis (gabungan) dari saran-saran sebelumnya.',
+ vocab:[['transcript','transkrip'],['omit','menghilangkan'],['observable','dapat diamati'],['interpretation','tafsiran'],['accessible','mudah diakses']],
+ posts:[['Mira','Monday, 08:15',"Our neighbourhood radio station posts written transcripts of its weekly interviews. I used to think that publishing every word was enough to make the programme accessible. Last week, a reader told me she could not tell when a speaker was joking because the transcript omitted the laughter in the studio. Has anyone found a practical way to preserve important context without making the text unnecessarily complicated?"],
+['Leon','Monday, 09:02',"We use short bracketed notes whenever a sound changes the meaning of a statement. For example, we mark a long pause when it helps explain why a response seems uncertain. We do not describe every chair movement or background noise. The goal is not to reproduce the entire recording but to provide enough context for a reader to interpret the exchange fairly."],
+['Rani','Monday, 10:40',"I agree, but I would be cautious about notes such as [angrily] or [sarcastically]. Those words describe an editor’s interpretation, not necessarily an observable event. Two listeners might disagree about whether a speaker sounds angry. A note like [voice becomes louder] is more specific, although it may still fail to communicate everything the audio conveys."],
+['Jonas','Monday, 12:05',"Our team once added several pages of sound descriptions to a short interview. The result was technically detailed but difficult to read. We now ask two people who did not hear the recording to review the transcript. If they misunderstand a central point because of missing context, we revise that part. The readers’ responses help us decide which details matter."],
+['Mira','Monday, 14:20',"These suggestions make sense. I will ask our editors to start with descriptions of observable sounds, then test whether readers can follow the main exchange. We may still provide the audio for people who want it. However, I do not want the written version to depend on the listener having access to that recording. The transcript needs to work as a document in its own right."]]}
+];
+const L='ABCDE';
+const Q=[null,
+{s:1,sk:'Main idea',lv:'Sedang',k:'B',q:'Which statement best expresses the central argument of the passage?',o:['Reducing deliveries is the most reliable way to increase urban bird populations.','Sound recordings can guide local decisions, provided their limits are understood.','Volunteers are more effective than professional researchers at monitoring wildlife.','Noise complaints should be replaced by a single measure of urban biodiversity.','The main purpose of recording a square is to identify sources of traffic.'],w:'Gagasan utama adalah manfaat rekaman suara yang dibatasi oleh kemampuan metode. Paragraf 3–4 membedakan keterdengaran dari populasi. A dan D melampaui bukti; C dan E bukan fokus.'},
+{s:1,sk:'Integrating text and graph',lv:'Mudah',k:'D',ref:['fig1','Lihat Figure 1'],q:'Which interpretation is supported by both Figure 1 and the passage?',o:['The restriction eliminated the sound of traffic from the square.','More birds were counted during the restriction than before it.','Conversation became impossible to recognise during the restriction.','Birdsong was detected in a larger share of clips during the restriction.','The three categories represent mutually exclusive groups of recordings.'],w:'Grafik menunjukkan birdsong meningkat dari 18% ke 45%. Itu adalah proporsi klip yang terdeteksi, bukan jumlah burung. Traffic tidak nol; conversation tetap terdeteksi; kategori dapat bertumpang tindih.'},
+{s:1,sk:'Vocabulary in context',lv:'Mudah',k:'A',ref:['p3','Lihat paragraf 3'],q:'The term “acoustic masking” in paragraph 3 refers to a situation in which ...',o:['a sound becomes harder to perceive because another sound interferes with it.','a recording is deliberately edited to remove all human voices.','a microphone changes a quiet sound into a loud one.','a group of birds stops producing sounds when it senses danger.','a volunteer labels the same recording using several categories.'],w:'Kalimat setelah istilah menjelaskan suara keras dapat menyamarkan suara yang lebih pelan. Opsi lain menyangkut penyuntingan, penguatan suara, perilaku burung, atau pelabelan.'},
+{s:1,sk:'Author’s purpose',lv:'Sedang',k:'E',q:'Why does the author mention that the same microphone settings and labelling rules were used?',o:['To prove that the delivery restriction caused every observed change.','To establish that the volunteers were trained to identify individual birds.','To explain why the percentages must total exactly 100.','To suggest that direct bird surveys would be unnecessary.','To show how the researchers made the two recording periods more comparable.'],w:'Pengaturan sama membantu keterbandingan data dua periode; tidak membuktikan kausalitas mutlak. B, C, dan D tidak didukung.'},
+{s:1,sk:'Evaluating evidence',lv:'Sulit',k:'C',q:'Which additional finding would most directly support the council’s proposed biodiversity claim about birds?',o:['A survey showing that residents prefer a quieter square.','An audio analysis showing that traffic sounds are less frequent.','Repeated direct surveys showing that more bird species use the square under comparable conditions.','A report confirming that volunteers agreed on their sound labels.','An interview showing that delivery drivers prefer a different route.'],w:'Survei langsung berulang yang menunjukkan lebih banyak spesies menguji keanekaragaman burung secara lebih langsung. Pilihan lain mengukur preferensi, suara, atau konsistensi label, bukan keragaman spesies.'},
+{s:2,sk:'Identifying key issue',lv:'Sedang',k:'A',q:'What problem with the original performance report is highlighted by the passage?',o:['It treated an improvement in a combined measure as evidence that all groups benefited.','It calculated repair duration instead of the time objects spent waiting.','It did not include the number of simple objects in the combined figure.','It assumed complex repairs could never be completed by technicians.','It recorded only customers who had abandoned their requests.'],w:'Rata-rata total membaik, tetapi antrean kompleks justru memburuk. B salah karena teks menyebut waktu sebelum mulai; C–E tidak didukung.'},
+{s:2,sk:'Reading a table',lv:'Mudah',k:'C',ref:['tab1','Lihat Table 1'],q:'Based on Table 1, which statement accurately describes the change after the fast queue was introduced?',o:['Both groups experienced shorter average waiting times.','The number of complex jobs became greater than the number of simple jobs.','Simple jobs waited less on average, while complex jobs waited longer.','The average waiting time for simple jobs remained unchanged.','The table shows that complex repairs took nine days to complete.'],w:'Simple: 6 menjadi 2 hari; complex: 7 menjadi 9 hari. Jumlah simple lebih besar. Data adalah waktu tunggu, bukan waktu pengerjaan.'},
+{s:2,sk:'Vocabulary in context',lv:'Mudah',k:'D',ref:['p3','Lihat paragraf 3'],q:'In paragraph 3, the word “aggregate” is closest in meaning to ...',o:['unreliable.','temporary.','individual.','combined.','unnecessary.'],w:'Aggregate berarti gabungan beberapa kelompok. Istilah ini merujuk pada ukuran keseluruhan, bukan ukuran individual.'},
+{s:2,sk:'Identifying assumptions',lv:'Sulit',k:'B',q:'Which assumption underlies the technicians’ alternative proposal?',o:['Every customer is willing to wait indefinitely for a complex repair.','A fast queue may be useful without leaving complex repairs insufficiently staffed.','The number of complex repairs will necessarily fall once waiting times are published.','Technicians should stop recording waiting times for simple jobs.','A single overall average is enough to evaluate fairness.'],w:'Usulan mempertahankan fast queue sambil menjamin jam teknisi bagi complex repairs mengandaikan manfaat keduanya dapat dikelola bersamaan. A, C, D, E bertentangan atau tidak relevan.'},
+{s:2,sk:'Author’s stance',lv:'Sedang',k:'E',q:'Which statement would the author most likely agree with?',o:['Any programme that lowers the combined average should be made permanent.','Separate group measures are unnecessary if the total number of jobs remains constant.','A service is efficient only when every customer waits exactly the same amount of time.','The best way to improve complex repairs is always to eliminate fast queues.','Performance reports should expose differences in outcomes rather than hide them behind a single figure.'],w:'Penutup secara eksplisit menekankan pengungkapan trade-off. A dan B mengabaikan distribusi; C dan D merupakan klaim absolut yang tidak didukung.'},
+{s:3,sk:'Synthesising two texts',lv:'Sedang',k:'D',q:'What shared position is expressed in both Text A and Text B?',o:['Inherited street names should always be preserved on public signs.','Street names should be changed whenever a majority requests it.','The historical meaning of a street name is less important than navigation.','A name change is possible, but its consequences should be addressed carefully.','Public authorities should avoid consulting residents about name changes.'],w:'A mengusulkan register historis; B menekankan transisi dan konsultasi. Keduanya tidak menolak perubahan secara mutlak, melainkan mengelola konsekuensinya.'},
+{s:3,sk:'Interpreting a phrase',lv:'Sedang',k:'A',q:'In Text A, the phrase “permanent endorsements” is used to distinguish ...',o:['historical memory from ongoing official approval.','public navigation from private transportation.','old documents from newly printed documents.','personal memories from inaccurate historical claims.','official records from privately maintained businesses.'],w:'Register memungkinkan nama lama dikenang sebagai catatan tanpa terus dipandang sebagai persetujuan atau penghormatan resmi.'},
+{s:3,sk:'Relationship between texts',lv:'Sulit',k:'C',q:'How does Text B extend the discussion in Text A?',o:['It denies that names can connect older and newer historical records.','It proposes that public registers should replace all street signs.','It adds a focus on public recognition and the practical implementation of change.','It argues that all inherited names are morally unacceptable.','It claims that changing street names has no effect on residents.'],w:'Teks B memperluas fokus ke makna pengakuan publik dan konsekuensi operasional: alamat, alat tulis, transisi, komunikasi, konsultasi.'},
+{s:3,sk:'Applying ideas',lv:'Sulit',k:'E',q:'Which proposed policy would best reflect the concerns of both authors?',o:['Retain every old sign even if residents object to the person it honours.','Change names immediately and remove all references to previous names.','Allow only businesses to decide whether a street should be renamed.','Create a register but prohibit all future changes to street names.','Maintain a searchable register of former names and introduce new names through a planned transition.'],w:'Register berasal dari A; transisi terencana dari B. Opsi lain mengabaikan salah satu atau kedua perhatian penulis.'},
+{s:3,sk:'Tone',lv:'Sedang',k:'B',q:'Which description best characterises the tone of Text B?',o:['Sarcastic and dismissive of residents’ concerns.','Measured and attentive to competing considerations.','Nostalgic and opposed to all forms of change.','Angry and demanding immediate action.','Indifferent to the social meaning of names.'],w:'Penulis menimbang makna simbolik dan konsekuensi praktis dengan nada terukur; tidak sarkastik, marah, atau menolak semua perubahan.'},
+{s:4,sk:'Purpose of a discussion',lv:'Mudah',k:'B',q:'What motivates Mira to start the discussion?',o:['She wants to remove all written transcripts from the station’s website.','She wants to preserve meaningful audio context while keeping transcripts readable.','She believes readers should always listen to the original recording first.','She is looking for a way to publish longer interviews.','She wants editors to identify speakers by their emotional state.'],w:'Posting awal menjelaskan pembaca gagal memahami lelucon karena tawa tidak dicatat; Mira meminta cara mempertahankan konteks tanpa membuat teks rumit.'},
+{s:4,sk:'Locating information',lv:'Mudah',k:'D',q:'Which participant explicitly warns against confusing an editor’s interpretation with observable evidence?',o:['Mira in her first post.','Leon.','Jonas.','Rani.','Mira in her final post.'],w:'Rani membedakan catatan seperti [angrily] dari deskripsi yang lebih teramati seperti [voice becomes louder].'},
+{s:4,sk:'Inference',lv:'Sedang',k:'A',q:'In Jonas’s post, “technically detailed but difficult to read” implies that ...',o:['adding more detail does not necessarily make a transcript more useful.','readers generally prefer audio recordings to written transcripts.','short interviews require more descriptions than long interviews.','sound descriptions should never be included in a transcript.','technical accuracy is incompatible with accessibility in every case.'],w:'Jonas menekankan bahwa detail berlebih dapat menghambat keterbacaan. Ia tetap menggunakan deskripsi yang dibutuhkan, sehingga D dan E terlalu mutlak.'},
+{s:4,sk:'Comparing viewpoints',lv:'Sulit',k:'E',q:'How does Jonas’s method complement Rani’s advice?',o:['It requires editors to replace descriptions with emotional interpretations.','It removes the need to decide whether a sound is observable.','It ensures readers agree on the emotion of every speaker.','It treats every missing sound as equally important.','It tests whether selected descriptions actually help readers understand the exchange.'],w:'Rani menekankan jenis catatan yang objektif; Jonas menguji manfaat catatan melalui pemahaman pembaca. Keduanya saling melengkapi.'},
+{s:4,sk:'Applying recommendations',lv:'Sedang',k:'C',q:'Which revision best follows the approach that Mira adopts in her final post?',o:['Replace all interview dialogue with an editor’s summary of the speakers’ emotions.','Add a description of every background sound and ask readers to listen to the recording.','Insert relevant observable sound notes and check comprehension with readers who have not heard the audio.','Keep the transcript unchanged but provide a link to the audio at the top.','Remove all contextual notes so that the written transcript contains only spoken words.'],w:'Mira ingin memulai dari bunyi teramati lalu menguji apakah pembaca memahami percakapan secara mandiri; C memenuhi keduanya.'}
+];
+const STEPS=[{id:'cover',t:'cover'},{id:'guide',t:'guide'}];
+for(let n=1;n<=20;n++)STEPS.push({id:'q'+n,t:'q',n});
+STEPS.push({id:'skor',t:'skor'},{id:'sumber',t:'sumber'});
+const setQs=s=>[1,2,3,4,5].map(i=>(s-1)*5+i);
+</script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+/* ---------- Nadia: karakter manga muslimah (orisinal) ---------- */
+const INK='#16213B',SKIN='#F8D5B4',CREAM='#F7F2E7',CSH='#E2D8C3',NAVY='#2A3C6A',CORAL='#E8554E',GOLD='#F2C14E';
+const spark=(x,y,s)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 -8L2 -2L8 0L2 2L0 8L-2 2L-8 0L-2 -2Z" fill="#FFE27A" stroke="${INK}" stroke-width="1.3" stroke-linejoin="round"/>`;
+function eye(x,side,dx=0,dy=0){const y=99;return `<ellipse cx="${x}" cy="${y}" rx="9.5" ry="12" fill="#fff" stroke="${INK}" stroke-width="2"/><ellipse cx="${x+dx}" cy="${y+1+dy}" rx="7.4" ry="9.8" fill="#2E7C80"/><ellipse cx="${x+dx}" cy="${y+2+dy}" rx="4" ry="6.2" fill="#10202B"/><circle cx="${x+dx-2.6}" cy="${y-3+dy}" r="2.9" fill="#fff"/><circle cx="${x+dx+2.6}" cy="${y+5+dy}" r="1.5" fill="#fff"/><path d="M${x-10.5} ${y-3}Q${x} ${y-17} ${x+10.5} ${y-3}" fill="none" stroke="${INK}" stroke-width="3.6" stroke-linecap="round"/><path d="M${x+side*10.5} ${y-3}l${side*3.5} -3.5" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`}
+const eyeHappy=x=>`<path d="M${x-9.5} 102Q${x} 89 ${x+9.5} 102" fill="none" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>`;
+const brow=d=>`<path d="${d}" fill="none" stroke="#3B2A24" stroke-width="2.6" stroke-linecap="round"/>`;
+const openMouth=`<path d="M88 121Q100 142 112 121Q100 126 88 121Z" fill="#C0393E" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M94 131Q100 136 106 131Q100 128 94 131Z" fill="#F29A9A"/>`;
+function nadia(mood,cls=''){
+ let eyes,brows,mouth,extra='',arm=`<path d="M156 218Q162 246 136 268" fill="none" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><path d="M156 218Q162 246 136 268" fill="none" stroke="${NAVY}" stroke-width="15" stroke-linecap="round"/><circle cx="136" cy="266" r="7.5" fill="${SKIN}" stroke="${INK}" stroke-width="2"/>`;
+ if(mood==='happy'){eyes=eye(80,-1)+eye(120,1);brows=brow('M72 82Q80 77 89 80')+brow('M111 80Q120 77 128 82');mouth=openMouth;extra=spark(24,56,1.1)+spark(178,66,.9)+spark(30,22,.7)}
+ else if(mood==='wave'){eyes=eyeHappy(80)+eyeHappy(120);brows=brow('M72 82Q80 77 89 80')+brow('M111 80Q120 77 128 82');mouth=openMouth;
+  arm=`<path d="M158 226Q192 208 178 158" fill="none" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><path d="M158 226Q192 208 178 158" fill="none" stroke="${NAVY}" stroke-width="15" stroke-linecap="round"/><circle cx="178" cy="150" r="9" fill="${SKIN}" stroke="${INK}" stroke-width="2"/><path d="M170 144l-2-8M176 141l0-9M182 142l2-8" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/><path d="M193 134q7 9 0 18M198 130q10 13 0 26" fill="none" stroke="${INK}" stroke-width="2" stroke-linecap="round"/>`;extra=spark(24,56,1)+spark(26,24,.7)}
+ else if(mood==='sad'){eyes=eye(80,-1,0,1)+eye(120,1,0,1);brows=brow('M72 84Q81 81 89 75')+brow('M111 75Q119 81 128 84');mouth=`<path d="M91 126Q100 134 109 126" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;extra=`<path d="M168 56Q175 68 168 74Q161 68 168 56Z" fill="#BEE4F6" stroke="${INK}" stroke-width="1.8"/>`}
+ else{eyes=eye(80,-1,1.4,-1.5)+eye(120,1,1.4,-1.5);brows=brow('M72 79Q80 73 89 77')+brow('M111 80Q120 80 128 82');mouth=`<path d="M93 126Q101 130 109 124" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;extra=`<text x="160" y="46" font-size="32" font-weight="800" fill="${CORAL}" stroke="${INK}" stroke-width="1.4" paint-order="stroke" font-family="Unbounded,Inter,sans-serif">?</text>`}
+ const sl=`<path d="M44 218Q38 246 64 268" fill="none" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><path d="M44 218Q38 246 64 268" fill="none" stroke="${NAVY}" stroke-width="15" stroke-linecap="round"/>`;
+ const book=`<rect x="62" y="252" width="76" height="40" rx="5" fill="${GOLD}" stroke="${INK}" stroke-width="2.5"/><path d="M71 252V292" stroke="${INK}" stroke-width="2"/><circle cx="102" cy="272" r="9" fill="${NAVY}"/><circle cx="105.5" cy="270" r="7.6" fill="${GOLD}"/>${spark(114,266,.55).replace('#FFE27A',NAVY)}`;
+ const svg=`<svg class="ch" viewBox="0 0 200 290" aria-hidden="true" focusable="false">
+<path d="M30 290L34 222C38 202 66 194 100 194C134 194 162 202 166 222L170 290Z" fill="${NAVY}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M76 210L100 252L124 210Z" fill="#FBF9F2" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100 238L76 228L78 250Z M100 238L124 228L122 250Z" fill="${CORAL}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/><rect x="94" y="231" width="12" height="15" rx="3" fill="#C23E38" stroke="${INK}" stroke-width="2"/>
+${sl}${arm.includes('M158 226')?'':''}${arm}${book}
+<circle cx="64" cy="266" r="7.5" fill="${SKIN}" stroke="${INK}" stroke-width="2"/>
+<path d="M100 12C62 12 42 44 42 86C42 118 38 138 30 164C25 182 22 198 24 212C46 220 74 214 100 222C126 214 154 220 176 212C178 198 175 182 170 164C162 138 158 118 158 86C158 44 138 12 100 12Z" fill="${CREAM}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46 152C48 176 52 196 56 212M154 152C152 176 148 196 144 212M78 154C74 176 72 196 72 214M122 154C126 176 128 196 128 214" fill="none" stroke="${CSH}" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="124" cy="172" r="4.6" fill="${GOLD}" stroke="${INK}" stroke-width="1.8"/>
+<ellipse cx="100" cy="100" rx="39" ry="43" fill="${SKIN}"/>
+<ellipse cx="70" cy="113" rx="7" ry="4" fill="#F59A94" opacity=".55"/><ellipse cx="130" cy="113" rx="7" ry="4" fill="#F59A94" opacity=".55"/>
+<path d="M98.5 110Q100.5 113 102.5 110.5" fill="none" stroke="#C99874" stroke-width="1.8" stroke-linecap="round"/>
+${eyes}${brows}${mouth}
+<path fill-rule="evenodd" d="M48 94A52 56 0 1 1 152 94A52 56 0 1 1 48 94ZM61 102A39 43 0 1 1 139 102A39 43 0 1 1 61 102Z" fill="${CREAM}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+${extra}</svg>`;
+ return `<div class="nadia ${cls}"><svg class="halo" viewBox="0 0 100 100" aria-hidden="true"><path d="${octa()}" fill="rgba(255,255,255,.45)"/></svg>${svg}</div>`;
+}
+function octa(){let p=[];for(let i=0;i<16;i++){const r=i%2?30:47,a=(i*22.5-90)*Math.PI/180;p.push((50+r*Math.cos(a)).toFixed(1)+' '+(50+r*Math.sin(a)).toFixed(1))}return 'M'+p.join('L')+'Z'}
+</script>
+<script>
+"use strict";
+/* ---------- state ---------- */
+const KEY='lbe01-nadia-v1';
+let ans={};try{ans=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){ans={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+let cur=0,pane='text',kind='',confirmReset=false;
+const stage=$('#stage');
+const correct=()=>Object.keys(ans).filter(n=>ans[n]===Q[n].k).length;
+const answered=()=>Object.keys(ans).length;
+/* ---------- passage builders ---------- */
+const para=(i,t,num)=>num?`<p class="para" id="p${i}"><span class="pn" aria-hidden="true">${i}</span><span>${esc(t)}</span></p>`:`<p class="para np">${esc(t)}</p>`;
+function chart(){const W=560,H=300,Lm=52,R=16,T=48,B=46,ph=H-T-B,y=v=>T+ph*(1-v/80),gw=(W-Lm-R)/3,bw=gw*.27;
+ const d=[['Traffic',72,38],['Conversation',35,42],['Birdsong',18,45]];let s='';
+ [0,20,40,60,80].forEach(v=>{s+=`<line class="gl" x1="${Lm}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm-8}" y="${y(v)+4}" text-anchor="end" font-size="13">${v}%</text>`});
+ d.forEach((c,i)=>{const cx=Lm+gw*(i+.5);[[c[1],cx-bw-3,'b1'],[c[2],cx+3,'b2']].forEach(b=>{s+=`<rect class="${b[2]}" x="${b[1]}" y="${y(b[0])}" width="${bw}" height="${y(0)-y(b[0])}"/><text x="${b[1]+bw/2}" y="${y(b[0])-6}" text-anchor="middle" font-size="14" font-weight="700">${b[0]}%</text>`});s+=`<text x="${cx}" y="${H-B+24}" text-anchor="middle" font-size="14" font-weight="600">${c[0]}</text>`});
+ s+=`<line x1="${Lm}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)" stroke-width="2.5"/><rect class="b1" x="${Lm}" y="10" width="14" height="14"/><text x="${Lm+20}" y="22" font-size="13">Before restriction</text><rect class="b2" x="${Lm+170}" y="10" width="14" height="14"/><text x="${Lm+190}" y="22" font-size="13">During restriction</text>`;
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart. Traffic 72% before, 38% during. Conversation 35% before, 42% during. Birdsong 18% before, 45% during.">${s}</svg>`}
+function passage(n){const S=SETS[n-1];let h=`<div class="head"><span class="chip">${esc(S.cat)}</span><h2>${esc(S.title)}</h2></div>`;
+ if(S.paras)h+=S.paras.map((t,i)=>para(i+1,t,true)).join('');
+ if(n===1)h+=`<figure class="fig" id="fig1">${chart()}<figcaption>Figure 1. Recognisable sound categories (% of clips). Simulated data.</figcaption></figure>`;
+ if(n===2)h+=`<figure class="fig" id="tab1"><table class="dt"><thead><tr><th>Job type</th><th>Before: jobs</th><th>Before: days</th><th>After: jobs</th><th>After: days</th></tr></thead><tbody><tr><td>Simple</td><td>80</td><td>6</td><td>80</td><td>2</td></tr><tr><td>Complex</td><td>20</td><td>7</td><td>20</td><td>9</td></tr></tbody></table><figcaption>Table 1. Waiting time before a technician begins work. Simulated data; days indicate average waiting time.</figcaption></figure>`;
+ if(n===3){h+=`<div class="tx"><h3>TEXT A — A name as a historical record</h3>${S.a.map(t=>para(0,t)).join('')}</div><div class="tx"><h3>TEXT B — A name as a public message</h3>${S.b.map(t=>para(0,t)).join('')}</div><figure class="fig"><div class="diag"><div class="dn">FORMER NAME<small>Historical record</small></div><span class="da" aria-hidden="true">↔</span><div class="dn">PUBLIC REGISTER<small>Links both names</small></div><span class="da" aria-hidden="true">↔</span><div class="dn">CURRENT NAME<small>Public sign</small></div></div><figcaption>Figure 2. Illustration of the public register proposed in Text A.</figcaption></figure>`}
+ if(n===4)h+=S.posts.map(p=>`<article class="post"><header><b aria-hidden="true">${p[0][0]}</b><strong>${p[0]}</strong><span>${p[1]}</span></header><p>${esc(p[2])}</p></article>`).join('')+`<p class="chip alt">Source: original fictional discussion written for this exercise.</p>`;
+ h+=`<details class="vocab"><summary>Kosakata Bantu</summary><dl>${S.vocab.map(v=>`<dt>${esc(v[0])}</dt><dd>${esc(v[1])}</dd>`).join('')}</dl></details>`;
+ return h}
+/* ---------- quiz pane ---------- */
+const OKMSG=['Masya Allah, jawabanmu tepat!','Alhamdulillah, benar! Pertahankan ya.','Keren, bukti di teksnya kamu tangkap dengan baik.'];
+const BADMSG=['Belum tepat, tidak apa-apa. Baca pembahasannya ya.','Semangat! Coba cari bukti pendukung di teks.','Kesalahan adalah bagian dari belajar. Yuk lihat kuncinya.'];
+function quiz(n){const q=Q[n],a=ans[n],S=SETS[q.s-1],list=setQs(q.s);
+ const tabs=list.map((m,i)=>{const st=ans[m]?(ans[m]===Q[m].k?'ok':'no'):'';const lb=ans[m]?(ans[m]===Q[m].k?', benar':', salah'):'';return `<button class="tab ${m===n?'cur':''} ${st}" data-go="q${m}" aria-label="Soal ${m}${lb}" ${m===n?'aria-current="true"':''}>${i+1}</button>`}).join('');
+ const got=list.filter(m=>ans[m]===Q[m].k).length;
+ let h=`<div class="tabs">${tabs}<span class="sc">Benar: ${got}/5</span></div><div class="card"><div class="qh"><span class="chip">Soal ${n}</span><span class="chip alt">${esc(q.sk)}</span><span class="chip alt">${q.lv}</span></div><p class="stem">${esc(q.q)}</p>${q.ref?`<button class="btn sm refbtn" data-ref="${q.ref[0]}" style="margin-top:.7rem">${q.ref[1]} ↗</button>`:''}</div>`;
+ h+=`<ul class="opts" role="group" aria-label="Pilihan jawaban">`+q.o.map((t,i)=>{const k=L[i];let c='',tag='';if(a){if(k===q.k){c='right';tag='Kunci'}else if(k===a){c='wrong';tag='Pilihanmu'}}
+  return `<li><button class="opt ${c}" data-k="${k}" ${a?'aria-disabled="true"':''}><span class="k">${k}</span><span>${esc(t)}</span><span class="tag">${tag}</span></button></li>`}).join('')+`</ul>`;
+ if(!a){h+=`<div class="fb">${nadia('think')}<div class="bubble">Pilih satu jawaban terbaik. Jawabanmu langsung dicek dan pembahasannya muncul di sini.</div></div>`}
+ else{const ok=a===q.k;h+=`<div class="fb">${nadia(ok?'happy':'sad')}<div class="bubble ${ok?'ok':'bad'}"><strong>${ok?'Benar.':'Kurang tepat.'}</strong> ${(ok?OKMSG:BADMSG)[n%3]}</div></div>
+ <div class="card why"><div class="row"><span class="chip">Kunci: ${q.k}</span>${ok?'':`<span class="chip alt">Pilihanmu: ${a}</span>`}<span class="chip alt">${esc(q.sk)}</span></div><p>${esc(q.w)}</p></div>`;
+ if(n%5===0)h+=`<div class="tip"><strong>Tips belajar.</strong> ${esc(S.tip)}</div>`;
+ h+=`<button class="btn sm refbtn" data-act="redo">Ulangi soal ini</button>`}
+ return h}
+/* ---------- slides ---------- */
+function cover(){return `<section class="cover"><svg class="cpat" aria-hidden="true"><rect width="100%" height="100%" fill="url(#khatam)"/></svg>
+<div class="cl"><p class="eyebrow">Bank Soal UTBK–SNBT 2027 · Paket 01</p><h1><span>LBE 01</span><span class="alt">English Literacy</span></h1><p class="tagline">Ultimate Bank Soal UTBK SNBT</p>
+<ul class="facts"><li>20 soal orisinal</li><li>4 set bacaan</li><li>Kunci &amp; pembahasan</li><li>Skor otomatis</li></ul><button class="btn gold lg" data-go="guide">Bismillah, mulai</button></div>
+<div class="cr"><div class="bubble">Assalamu’alaikum! Aku Nadia. Yuk latihan literasi Bahasa Inggris bersama.</div>${nadia('wave','xl')}</div></section>`}
+function guide(){return `<div class="two"><div><h2 class="t">Cara pakai &amp; scoring</h2><ol class="steps"><li>Baca teks dengan teliti. Buka Kosakata Bantu jika ada kata sulit.</li><li>Pilih jawaban A–E. Jawaban langsung dicek dan dikunci.</li><li>Baca kunci dan pembahasan untuk memahami alasannya.</li><li>Lihat total benar di pojok atas atau di slide Skor.</li></ol>
+<div class="card"><strong>Pintasan keyboard</strong><p>← → pindah soal · A–E pilih jawaban · Esc tutup daftar.</p></div></div>
+<div><div class="card"><p class="eyebrow">Skor latihan</p><div class="formula">(Jumlah Benar / 20) × 100</div><p style="margin-top:.7rem;color:var(--soft);font-size:.9rem">Estimasi latihan mandiri, bukan konversi skor IRT resmi UTBK.</p></div>
+<div class="fb">${nadia('happy','md')}<div class="bubble">Tenang, kerjakan satu per satu. Bismillah!</div></div></div></div>`}
+function scoreSlide(){const c=correct(),a=answered(),sc=c*5;const mood=a<20?'think':sc>=80?'happy':sc>=60?'happy':'sad';
+ const msg=a<20?`Terjawab ${a}/20. Lanjutkan ya, masih ada ${20-a} soal.`:sc>=80?'Alhamdulillah, hasilmu bagus! Terus pertahankan.':sc>=60?'Masya Allah, sudah baik. Ulas lagi soal yang masih keliru.':'Jangan menyerah. Pelajari pembahasan, lalu coba lagi.';
+ const br=SETS.map(S=>{const g=setQs(S.n).filter(m=>ans[m]===Q[m].k).length;return `<div class="cb"><span>Chapter ${S.n}</span><div class="bar"><i style="width:${g*20}%"></i></div><span>${g}/5</span></div>`}).join('');
+ const chips=Q.slice(1).map((q,i)=>{const n=i+1,st=ans[n]?(ans[n]===q.k?'ok':'no'):'';return `<button class="tab ${st}" data-go="q${n}" aria-label="Soal ${n}${ans[n]?(st==='ok'?', benar':', salah'):', belum dijawab'}">${st==='ok'?'✓':st==='no'?'✗':n}</button>`}).join('');
+ const wr=Q.slice(1).map((q,i)=>({q,n:i+1})).filter(x=>ans[x.n]&&ans[x.n]!==x.q.k).map(x=>`<button class="rv" data-go="q${x.n}"><strong>No. ${x.n}</strong><span>${esc(x.q.sk)} · ${x.q.lv}</span><span style="margin-left:auto">Kunci ${x.q.k}</span></button>`).join('')||`<p style="color:var(--soft)">${a?'Tidak ada soal yang salah.':'Belum ada jawaban.'}</p>`;
+ return `<div class="two"><div><div class="card"><p class="eyebrow">Skor latihan</p><div class="bigscore">${sc}<small> / 100</small></div><p style="margin-top:.5rem">(${c} / 20) × 100 · Benar ${c} · Terjawab ${a}/20</p></div>
+<div class="fb">${nadia(mood,'md')}<div class="bubble ${a===20&&sc>=60?'ok':''}">${msg}</div></div><div class="card"><strong>Per chapter</strong>${br}</div></div>
+<div><div class="card"><strong>Rekap jawaban</strong><div class="chips" style="margin-top:.6rem">${chips}</div></div><div class="card"><strong>Perlu diulang</strong>${wr}</div>
+<div class="card">${confirmReset?`<p><strong>Hapus semua jawaban?</strong></p><div style="display:flex;gap:.6rem;margin-top:.6rem"><button class="btn sm gold" data-act="reset-yes">Ya, reset</button><button class="btn sm" data-act="reset-no">Batal</button></div>`:`<button class="btn sm" data-act="reset">Reset progres</button>`}</div></div></div>`}
+function sumber(){return `<div class="card" style="max-width:52rem"><h2 class="t">Catatan sumber &amp; batasan</h2><ul style="line-height:1.8;padding-left:1.2rem"><li>Disusun dari <em>Bank Soal UTBK–SNBT 2027 · Literasi dalam Bahasa Inggris (LBE)</em> oleh FisikaAsik, Paket 01 (20 soal, kunci, pembahasan, kisi-kisi).</li><li>Paket LBE 02 di file sumber hanya halaman pembuka tanpa naskah soal, jadi tidak dimuat.</li><li>Materi latihan independen, bukan soal resmi SNPMB. Tingkat kesulitan adalah estimasi penyusun, belum dikalibrasi IRT.</li><li>Kosakata Bantu ditambahkan untuk siswa. Istilah yang ditanyakan langsung di soal sengaja tidak dimasukkan.</li><li>Ebook asli: <a href="https://lynk.id/fisikaasik" target="_blank" rel="noopener">lynk.id/fisikaasik</a></li></ul></div>`}
+/* ---------- render ---------- */
+function setView(n){const S=SETS[n-1];return `<div class="seg"><button class="btn" data-pane="text">Teks</button><button class="btn" data-pane="quiz">Soal</button></div><section class="set" data-pane="${pane}"><article class="pane text card" id="txt">${passage(n)}</article><div class="pane quiz" id="qz"></div></section>`}
+function segSync(){document.querySelectorAll('[data-pane].btn').forEach(b=>b.classList.toggle('on',b.dataset.pane===pane));const s=$('.set');if(s)s.dataset.pane=pane}
+function render(){const s=STEPS[cur];
+ if(s.t==='q'){const set=Q[s.n].s;if(kind!=='set'+set){pane='text';stage.innerHTML=setView(set);kind='set'+set}
+  const z=$('#qz');z.innerHTML=quiz(s.n);z.scrollTop=0;segSync()}
+ else{kind=s.t;stage.innerHTML=s.t==='cover'?cover():s.t==='guide'?guide():s.t==='skor'?scoreSlide():sumber();stage.scrollTop=0}
+ $('#pScore').textContent=`Benar ${correct()}/20`;$('#pAns').textContent=`Terjawab ${answered()}/20`;
+ $('#bPrev').disabled=cur===0;$('#bNext').disabled=cur===STEPS.length-1;
+ $('#pLbl').textContent=s.t==='q'?`Soal ${s.n} dari 20`:{cover:'Sampul',guide:'Panduan',skor:'Skor latihan',sumber:'Sumber'}[s.t];
+ $('#pBar').style.width=(cur/(STEPS.length-1)*100)+'%';
+ document.title='LBE 01 English Literacy'}
+function go(id){const i=STEPS.findIndex(x=>x.id===id);if(i<0)return;cur=i;closeMenu();try{history.replaceState(null,'','#'+id)}catch(e){location.hash=id}render()}
+const step=d=>{const i=cur+d;if(i>=0&&i<STEPS.length)go(STEPS[i].id)};
+function answer(n,k){if(ans[n])return;ans[n]=k;save();render2(n);$('#live').textContent=k===Q[n].k?'Benar.':'Kurang tepat. Kunci '+Q[n].k+'.'}
+function render2(n){const z=$('#qz'),t=z.scrollTop;z.innerHTML=quiz(n);z.scrollTop=t;$('#pScore').textContent=`Benar ${correct()}/20`;$('#pAns').textContent=`Terjawab ${answered()}/20`}
+function jump(id){if(window.matchMedia('(max-width:900px)').matches){pane='text';segSync()}const el=document.getElementById(id);if(!el)return;el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+/* ---------- menu ---------- */
+function openMenu(){const m=$('#menu');let h='<div style="display:flex;justify-content:space-between;align-items:center"><h2 class="t">Daftar soal</h2><button class="btn sm" data-act="close">Tutup</button></div><div style="display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap"><button class="btn sm" data-go="cover">Sampul</button><button class="btn sm" data-go="guide">Panduan</button><button class="btn sm gold" data-go="skor">Skor</button><button class="btn sm" data-go="sumber">Sumber</button></div>';
+ SETS.forEach(S=>{h+=`<h3>Chapter ${S.n} · ${esc(S.cat)}</h3><div class="chips">${setQs(S.n).map(n=>{const st=ans[n]?(ans[n]===Q[n].k?'ok':'no'):'';return `<button class="tab ${st}" data-go="q${n}" aria-label="Soal ${n}${ans[n]?(st==='ok'?', benar':', salah'):''}">${n}</button>`}).join('')}</div>`});
+ $('#sheet').innerHTML=h;m.hidden=false;$('#sheet').querySelector('button').focus()}
+function closeMenu(){$('#menu').hidden=true}
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-go]');if(!t)return;
+ if(t.dataset.go)return go(t.dataset.go);
+ if(t.dataset.k&&STEPS[cur].t==='q')return answer(STEPS[cur].n,t.dataset.k);
+ if(t.dataset.ref)return jump(t.dataset.ref);
+ if(t.classList.contains('btn')&&t.dataset.pane){pane=t.dataset.pane;return segSync()}
+ const a=t.dataset.act;if(!a)return;
+ if(a==='menu')openMenu();else if(a==='close')closeMenu();
+ else if(a==='redo'){delete ans[STEPS[cur].n];save();render2(STEPS[cur].n)}
+ else if(a==='reset'){confirmReset=true;render()}else if(a==='reset-no'){confirmReset=false;render()}
+ else if(a==='reset-yes'){ans={};save();confirmReset=false;render()}});
+$('#menu').addEventListener('click',e=>{if(e.target.id==='menu')closeMenu()});
+$('#bPrev').onclick=()=>step(-1);$('#bNext').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(!$('#menu').hidden){if(e.key==='Escape')closeMenu();return}
+ if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);
+ else if(STEPS[cur].t==='q'&&/^[a-eA-E]$/.test(e.key))answer(STEPS[cur].n,e.key.toUpperCase())});
+addEventListener('hashchange',()=>{const i=STEPS.findIndex(x=>x.id===location.hash.slice(1));if(i>=0&&i!==cur){cur=i;render()}});
+{const i=STEPS.findIndex(x=>x.id===location.hash.slice(1));cur=i>=0?i:0;render()}
+</script>
+
+</body></html>
